@@ -10,7 +10,7 @@ To keep your project skills synced with this repository, use the `sync-skills.sh
 
 Add this to your `~/.zshrc`:
 ```bash
-alias michi-sync='"/Users/porrascamacho/Library/CloudStorage/GoogleDrive-wporrasq@gmail.com/Mi unidad/ANTIGRAVITY/agent-skills/sync-skills.sh"'
+alias michi-sync='"/Users/porrascamacho/Library/CloudStorage/GoogleDrive-wporrasq@gmail.com/Mi unidad/ANTIGRAVITY/antigravity-global-skills/sync-skills.sh"'
 ```
 
 Then, from within any project root, simply run:
@@ -20,7 +20,7 @@ michi-sync
 
 ### 📁 Option 2: Direct Execution
 ```bash
-"/Users/porrascamacho/Library/CloudStorage/GoogleDrive-wporrasq@gmail.com/Mi unidad/ANTIGRAVITY/agent-skills/sync-skills.sh" .
+"/Users/porrascamacho/Library/CloudStorage/GoogleDrive-wporrasq@gmail.com/Mi unidad/ANTIGRAVITY/antigravity-global-skills/sync-skills.sh" .
 ```
 
 ---
@@ -28,10 +28,10 @@ michi-sync
 ## 🛠 Adding to GitHub
 
 To push this local repository to GitHub:
-1. Create a **new empty repository** on your GitHub account named `agent-skills`.
+1. Create a **new empty repository** on your GitHub account named `antigravity-global-skills`.
 2. Run the following commands:
 ```bash
-git remote add origin https://github.com/YOUR_GITHUB_USER/agent-skills.git
+git remote add origin https://github.com/wporrasq/antigravity-global-skills.git
 git branch -M main
 git push -u origin main
 ```
